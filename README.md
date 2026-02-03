@@ -49,22 +49,6 @@ src/
 │ └── localStorage.js
 │── App.jsx
 
-
----
-
-## 🛠️ Setup & Installation
-
-1. **Clone repository**
-```bash
-git clone https://github.com/tuqeer6/Employee-Management-System-.git
-
-
-npm install
-
-npm run dev
-
-credentails are avaliable in localStorage.jsx file for admin and employees
-
 ✨ Usage
 
 Admin logs in and assigns tasks to employees
@@ -96,6 +80,22 @@ No backend; all data is stored in the browser's localStorage
 Refreshing the page maintains session using localStorage
 
 Designed for learning React state management and task flow
+
+---
+
+## 🛠️ Setup & Installation
+
+1. **Clone repository**
+```bash
+git clone https://github.com/tuqeer6/Employee-Management-System-.git
+
+
+npm install
+
+npm run dev
+
+credentails are avaliable in localStorage.jsx file for admin and employees
+
 
 
 # React + Vite
